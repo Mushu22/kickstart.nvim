@@ -164,8 +164,8 @@ vim.opt.inccommand = 'split'
 vim.opt.scrolloff = 5
 
 -- set default tab indentation to 4 sapces
-vim.opt.tabstop = 4
-vim.opt.shiftwidth = 4
+vim.opt.tabstop = 2
+vim.opt.shiftwidth = 2
 -- indentation / auto indentation (= operator) use space by default
 vim.opt.expandtab = true
 
