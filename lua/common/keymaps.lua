@@ -73,3 +73,7 @@ silent_keymap("v", "<A-k>", ":m '<-2<CR>gv=gv", { desc = "Move lines Down" })
 
 -- Disable new yanking if paste on visual mode
 vim.keymap.set("v", "p", '"_dP')
+
+-- call my custom colorscheme selector
+local colorscheme = require("common.colorscheme")
+vim.keymap.set("n", "<leader>u", colorscheme.select, { desc = "Select UI theme" })
